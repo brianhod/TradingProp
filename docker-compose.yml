@@ -1,0 +1,25 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: tradingprop
+      POSTGRES_USER: tradingapp
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-LocalDemoOnly_123!}
+    ports: ["127.0.0.1:5432:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U tradingapp -d tradingprop"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_PID: Developer
+      MSSQL_SA_PASSWORD: ${MSSQL_SA_PASSWORD:-LocalDemoOnly_123!}
+    ports: ["127.0.0.1:1433:1433"]
+    volumes: ["sqldata:/var/opt/mssql"]
+volumes:
+  pgdata:
+  sqldata:

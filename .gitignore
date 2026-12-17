@@ -1,0 +1,11 @@
+**/bin/
+**/obj/
+.vs/
+*.db
+*.db-wal
+*.db-shm
+.env
+EXTF_*.csv
+*.fdb
+*.fbk
+.env
