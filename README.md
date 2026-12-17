@@ -2,6 +2,8 @@
 
 .NET 8 WPF / MVVM proprietary trading simulation and financial systems reference implementation. **Simulation only. Not a certified or production trading, accounting or regulatory system.** The source is supplied as-is; compilation and tests were not run in the authoring environment (no .NET SDK or Windows). No live credentials or order routes are supplied.
 
+<img width="1416" height="912" alt="image" src="https://github.com/user-attachments/assets/b64b9188-858b-4439-80b9-935024c992c8" />
+
 ## Quick start (Windows 10/11)
 
 Install the .NET 8 SDK and optionally Visual Studio 2022 with the .NET desktop development workload. Extract the entire archive and open `TradingPropPnL.sln`, select the WPF project and press F5. Or in PowerShell from the solution folder:
